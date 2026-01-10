@@ -11,12 +11,10 @@
 
 - [🎯 Aperçu](#-aperçu)
 - [✨ Fonctionnalités](#-fonctionnalités)
-- [🛠️ Technologies](#️-technologies)
 - [🚀 Installation](#-installation)
 - [📁 Architecture](#-architecture)
 - [🎨 Interface](#-interface)
 - [⚡ Performance](#-performance)
-- [🧪 Tests](#-tests)
 - [📈 Roadmap](#-roadmap)
 - [🤝 Contribution](#-contribution)
 
