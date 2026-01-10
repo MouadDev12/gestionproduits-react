@@ -24,11 +24,7 @@
 
 **Product Management System** est une application web Single Page Application (SPA) conçue pour la gestion complète et professionnelle d'inventaires de produits. Développée avec les dernières technologies React et Redux, elle offre une expérience utilisateur moderne et intuitive.
 
-### 🎪 Démo en Direct
-```bash
-npm run dev
-# Ouvrez http://localhost:5173
-```
+
 
 ## ✨ Fonctionnalités
 
@@ -56,27 +52,7 @@ npm run dev
 - **Micro-Interactions** : Animations fluides et feedback
 - **Accessibilité** : Conforme aux standards WCAG
 
-## 🛠️ Technologies
 
-### Core Stack
-```json
-{
-  "frontend": {
-    "React": "19.2.0",
-    "Redux Toolkit": "2.11.2", 
-    "React Redux": "9.2.0"
-  },
-  "ui": {
-    "Lucide React": "0.263.1",
-    "CSS3": "Variables + Grid + Flexbox"
-  },
-  "tooling": {
-    "Vite": "7.2.4",
-    "ESLint": "9.39.1",
-    "Vitest": "4.0.16"
-  }
-}
-```
 
 ### Architecture Patterns
 - **Redux Toolkit** : Gestion d'état prévisible avec RTK Query ready
@@ -90,21 +66,8 @@ npm run dev
 - **Node.js** ≥ 16.0.0
 - **npm** ≥ 7.0.0 ou **yarn** ≥ 1.22.0
 
-### Installation Rapide
-```bash
-# 1. Cloner le repository
-git clone https://github.com/votre-username/product-management-react.git
-cd product-management-react
 
-# 2. Installer les dépendances
-npm install
 
-# 3. Démarrer en développement
-npm run dev
-
-# 4. Ouvrir dans le navigateur
-# http://localhost:5173
-```
 
 ### Scripts Disponibles
 ```bash
@@ -180,19 +143,7 @@ src/
 - **Bundle Size** : < 500KB gzipped
 - **Lighthouse Score** : > 90/100
 
-## 🧪 Tests
 
-### Stratégie de Test
-```bash
-# Tests unitaires composants
-npm run test
-
-# Tests avec coverage
-npm run test:coverage
-
-# Tests en mode watch
-npm run test:watch
-```
 
 ### Couverture Actuelle
 - **Composants** : 85%+ couverture
@@ -234,39 +185,7 @@ npm run test:watch
 - **Conventional Commits** : Messages de commit standardisés
 - **Husky** : Pre-commit hooks pour qualité
 
-### Environnement de Développement
-```bash
-# Installation des hooks de développement
-npm run prepare
 
-# Vérification complète avant commit
-npm run pre-commit
-```
 
-## 📄 Licence
 
-Ce projet est sous licence **MIT**. Voir [LICENSE](LICENSE) pour plus de détails.
 
-## 👨‍💻 Auteur & Équipe
-
-**Développeur Principal**
-- 🐙 GitHub: [@votre-username](https://github.com/votre-username)
-- 💼 LinkedIn: [Votre Profil](https://linkedin.com/in/votre-profil)
-- 📧 Email: votre.email@domain.com
-
-## 🙏 Remerciements & Crédits
-
-- **[React Team](https://reactjs.org/)** pour le framework révolutionnaire
-- **[Redux Team](https://redux.js.org/)** pour la gestion d'état prévisible
-- **[Lucide](https://lucide.dev/)** pour les icônes élégantes
-- **[Vite Team](https://vitejs.dev/)** pour l'outillage ultra-rapide
-
----
-
-<div align="center">
-
-**⭐ Star ce projet si il vous a été utile !**
-
-[🐛 Reporter un Bug](../../issues) • [💡 Demander une Feature](../../issues) • [📖 Documentation](../../wiki)
-
-</div>
