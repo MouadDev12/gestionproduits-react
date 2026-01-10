@@ -8,30 +8,16 @@ const ProductForm = ({ product, onClose }) => {
   const loading = useSelector(selectProductsLoading);
 
   const [formData, setFormData] = useState({
-    name: '',
-    description: '',
-    price: '',
-    category: '',
-    stock: '',
-    sku: '',
-    status: 'active'
+    name: product?.name || '',
+    description: product?.description || '',
+    price: product?.price || '',
+    category: product?.category || '',
+    stock: product?.stock || '',
+    sku: product?.sku || '',
+    status: product?.status || 'active'
   });
 
   const [errors, setErrors] = useState({});
-
-  useEffect(() => {
-    if (product) {
-      setFormData({
-        name: product.name || '',
-        description: product.description || '',
-        price: product.price || '',
-        category: product.category || '',
-        stock: product.stock || '',
-        sku: product.sku || '',
-        status: product.status || 'active'
-      });
-    }
-  }, [product]);
 
   const categories = [
     'Informatique',
@@ -78,7 +64,7 @@ const ProductForm = ({ product, onClose }) => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
+
     if (!validateForm()) {
       return;
     }
@@ -91,9 +77,9 @@ const ProductForm = ({ product, onClose }) => {
 
     try {
       if (product) {
-        await dispatch(updateProduct({ 
-          id: product.id, 
-          updates: productData 
+        await dispatch(updateProduct({
+          id: product.id,
+          updates: productData
         })).unwrap();
       } else {
         await dispatch(addProduct(productData)).unwrap();
@@ -110,7 +96,7 @@ const ProductForm = ({ product, onClose }) => {
       ...prev,
       [name]: value
     }));
-    
+
     // Effacer l'erreur du champ modifié
     if (errors[name]) {
       setErrors(prev => ({

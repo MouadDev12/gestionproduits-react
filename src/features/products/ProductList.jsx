@@ -66,7 +66,7 @@ const ProductList = () => {
     <div className="product-management">
       <div className="header">
         <h1>Gestion des Produits</h1>
-        <button 
+        <button
           className="btn btn-primary"
           onClick={() => setShowForm(true)}
         >
@@ -100,7 +100,7 @@ const ProductList = () => {
       <div className="products-stats">
         <p>
           {products.length} produit{products.length !== 1 ? 's' : ''} trouvé{products.length !== 1 ? 's' : ''}
-          {filters.search || filters.category || filters.status ? 
+          {filters.search || filters.category || filters.status ?
             ` (${pagination.totalItems} au total)` : ''
           }
         </p>
@@ -128,7 +128,7 @@ const ProductList = () => {
             <div className="empty-state">
               <p>Aucun produit trouvé</p>
               {(filters.search || filters.category || filters.status) && (
-                <button 
+                <button
                   className="btn btn-secondary"
                   onClick={() => dispatch(setFilters({ search: '', category: '', status: '' }))}
                 >
@@ -151,6 +151,7 @@ const ProductList = () => {
 
       {showForm && (
         <ProductForm
+          key={editingProduct ? editingProduct.id : 'new'}
           product={editingProduct}
           onClose={handleCloseForm}
         />
